@@ -1,0 +1,17 @@
+# Dependências principais
+torch>=2.0.0
+transformers>=4.30.0
+datasets>=2.14.0
+python-dotenv>=1.0.0
+
+# Para OpenAI (opcional - só se for usar)
+openai>=1.0.0
+
+# Para Ollama Cloud (necessário)
+ollama>=0.1.0
+
+# Para geração de dados
+requests>=2.31.0
+
+# Utilitários
+tqdm>=4.65.0

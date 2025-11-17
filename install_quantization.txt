@@ -1,0 +1,2 @@
+# Instalar biblioteca necessária para quantização
+pip install bitsandbytes accelerate
